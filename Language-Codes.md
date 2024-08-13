@@ -13,7 +13,7 @@ Below contains a list of commonly used language codes from the ISO 639-3 standar
   You may refer to the `ISO-639` column below to find the correct three-digit code to fill in the SIL code column.
 
 
-## Languagee Codes Table
+## Language Codes Table
 
 |英語 |語族  |iso 639-3 |方言|
 |-----|-----|----------|-----|
