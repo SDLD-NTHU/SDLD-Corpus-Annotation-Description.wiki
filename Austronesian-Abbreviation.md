@@ -1,4 +1,5 @@
-# Austronesian Abbreviations 
+- **Austronesian Abbreviations **:  
+  This table contains abbreviations commonly used in Austronesian linguistics, provided by the center's staff based on actual needs.
 
 | Abbreviation | English Translation | Chinese Translation |
 |--------------|---------------------|---------------------|
