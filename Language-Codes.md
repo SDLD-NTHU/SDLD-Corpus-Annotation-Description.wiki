@@ -1,7 +1,7 @@
 ## Overview
 
 Below contains a list of commonly used language codes from the ISO 639-3 standard.
-- This table includes language codes that are frequently used in linguistic data annotation.
+- The table includes language codes that are frequently used in linguistic data annotation.
 - For a comprehensive list of language codes, you can visit the official ISO 639-3 site [here](https://iso639-3.sil.org/code_tables/639/data?title=xsy&field_iso639_cd_st_mmbrshp_639_1_tid=94671&name_3=&field_iso639_element_scope_tid=All&field_iso639_language_type_tid=All&items_per_page=200).
 
 ## Instructions for Use
