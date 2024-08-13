@@ -84,3 +84,5 @@ Below contains a list of commonly used language codes from the ISO 639-3 standar
 |Vitenamese|	越南語|	vie	||
 |Japanese|	日語|	jpn	||
 
+--------------
+Please ensure that the language code used is accurate and corresponds to the data being annotated. If you have any questions or need further assistance, feel free to contact us.
