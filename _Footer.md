@@ -1,1 +1,0 @@
-Thank you for your attention and contributions to this project. If you have any questions or suggestions, please feel free to contact us.
