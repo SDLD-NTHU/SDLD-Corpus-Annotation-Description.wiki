@@ -1,4 +1,4 @@
-# Project SDLD
+# SDLD
 
 Welcome to the project **SDLD**. Here you can find the abbreviation lists and language codes used in our project.
 
