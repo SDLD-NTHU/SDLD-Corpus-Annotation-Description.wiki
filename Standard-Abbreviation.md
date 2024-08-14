@@ -13,7 +13,7 @@ For filling out the `Interlinear gloss: Mandarin` column in `UniversalTemplate`,
 
 To save space, for `Interlinear gloss: Mandarin` column, you can directly use the Leipzig glossing rules system for person and number markings, without translating them into Chinese. For example, the Chinese pronoun "他" can be annotated as `3SG`, without the need to further label it as "第三人稱單數".
 
-## Abbreviation Table
+## 4. Abbreviation Table
 | Abbreviation | English Translation | Chinese Translation |
 |--------------|---------------------|---------------------|
 | 1         | first person         | 第一人稱             |
