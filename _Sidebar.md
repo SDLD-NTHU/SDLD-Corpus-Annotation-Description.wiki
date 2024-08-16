@@ -1,5 +1,5 @@
 **SDLD**
-* [Home](https://github.com/SDLD-NTHU/SDLD-Corpus-Annotation-Description/wiki/SDLD-Corpus)
+* [Home](https://github.com/SDLD-NTHU/SDLD-Corpus-Annotation-Description/wiki)
 
 **Lists of Abbreviations**
 * [Standard Abbreviations](https://github.com/Leroy1027/Corpus_Discription/wiki/Standard-Abbreviation)
