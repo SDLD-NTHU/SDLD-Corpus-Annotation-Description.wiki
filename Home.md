@@ -4,10 +4,10 @@ Welcome to the SDLD Corpus Annotation project. This Wiki provides detailed infor
 
 ## Lists of Abbreviations
 
-Our corpus annotation primarily follows the Leipzig Glossing Rules, with corresponding Chinese abbreviations provided for reference by Chinese users. You can explore the following pages to find both standard and custom abbreviations:
+Our corpus annotation primarily follows the Leipzig Glossing Rules, with corresponding Chinese abbreviations provided for reference by Chinese users. You can explore the following pages to find both Standard Abbreviations and Further Appendices:
 
-- **[Standard Abbreviation](Standard-Abbreviation)**: Derived from the Leipzig Glossing Rules.
-- **[Custom Abbreviation](Custom-Abbreviation)**: Contains custom abbreviations and annotation guidelines created by SDLD.
+- **[Standard Abbreviations](Standard-Abbreviations)**: Derived from the Leipzig Glossing Rules.
+- **[Further Appendices](Custom-Abbreviation)**: Contains custom abbreviations and annotation guidelines for languages such as Austronesian languages and others, created by SDLD.
 
 ## Language Codes
 
