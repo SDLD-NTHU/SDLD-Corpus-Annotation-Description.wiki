@@ -6,6 +6,6 @@ Welcome to the description of SDLD Corpus Annotation. Here you can find the abbr
 - [Standard Abbreviation](Standard-Abbreviation)
 - [Austronesian Abbreviation](Austronesian-Abbreviation)
 
-## SIL codes
+## Language codes
 - [Language Codes](Language-Codes)
 
