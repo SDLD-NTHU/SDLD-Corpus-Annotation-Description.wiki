@@ -4,7 +4,7 @@
 
 - **Standard Abbreviation**:  
 
-This file is based on The Leipzig Glossing Rules: Conventions for interlinear morpheme-by-morpheme glosses, providing a list of standardized abbreviations. The source of this data is the official document, which can be accessed at the following link: [Leipzig Glossing Rules PDF](https://www.eva.mpg.de/lingua/pdf/Glossing-Rules.pdf).
+This `Standard Abbreviation` is based on The Leipzig Glossing Rules: Conventions for interlinear morpheme-by-morpheme glosses, providing a list of standardized abbreviations. The source of this data is the official document, which can be accessed at the following link: [Leipzig Glossing Rules PDF](https://www.eva.mpg.de/lingua/pdf/Glossing-Rules.pdf).
 
 ## 2. Usage Instructions
 
