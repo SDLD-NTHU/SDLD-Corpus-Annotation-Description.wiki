@@ -25,7 +25,7 @@ Below contains a list of commonly used language codes from the ISO 639-3 standar
 |Bunun|	布農語|	bnn|	Zhuo qun 卓群|
 |Bunun|	布農語|	bnn|	Jun qun 郡群|
 |Bunun	|布農語|	bnn	|Luan qun 巒群|
-|Puyuma|	卑南語	|pyu|	Chu lu 初鹿|
+|Puyuma|	卑南語	|pyu|Xi qun 西群|
 |Puyuma|	卑南語|	pyu|	Zhi ben 知本|
 |Puyuma	|卑南語|	pyu	|Nan wang 南王|
 |Puyuma|	卑南語|	pyu|	Jian he 建和|
