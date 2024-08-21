@@ -31,8 +31,8 @@ Below contains a list of commonly used language codes from the ISO 639-3 standar
 |Puyuma|	卑南語|	pyu|	Jian he 建和|
 |Hlaʼalua|	拉阿魯哇語|	sxr|	|
 |Thau|	邵語|	ssf	| |
-|Amis/Pangcah|	阿美語|	ami|	Siwkolan 秀姑巒|
-|Amis/Pangcah|	阿美語|	ami	|Nanshi 南勢|
+|Amis/Pangcah|	阿美語|	ami|	Xiu gu luan 秀姑巒|
+|Amis/Pangcah|	阿美語|	ami	|Nan shi 南勢|
 |Amis/Pangcah|	阿美語|	ami|	Heng chun 恆春|
 |Amis/Pangcah|	阿美語|	ami	|Hai an 海岸|
 |Amis/Pangcah|	阿美語|	ami|	Ma lan馬蘭|
