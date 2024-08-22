@@ -1,22 +1,32 @@
-# Austronesian Abbreviations
-  This table contains abbreviations commonly used in Austronesian linguistics, provided by the center's staff based on actual needs.
+# Austronesian Abbreviations 南島語標註說明
 
-## 重疊(RED)的標註方式
+  This table contains abbreviations commonly used in Austronesian linguistics, provided by the SDLD's staff based on actual needs.
+  南島語標註說明提供本中心人員自訂的縮寫表及標記方式。
 
-我們使用 ** ~ ** 標記，以下列四類五例為基礎，配合中心提供的 glossing rule 原則處理重疊相關的詞項：
+## Annotating Reduplication | 重疊標記說明
 
-					
-| 重疊類別 | 語料範例 | 標註範例 |
-|--------------|-----------------|----------------|
-|(1) 詞彙化重疊：|wawa (小孩) |	小孩(重疊)|
-|(2) 複數語意重疊：|wawawawa (小孩們)|重疊~小孩(重疊)|
-|            |	lopalopasan (桃子園)	|重疊~桃子-處所語態|
-|(3) 歷史中綴：|	faliwfiw' (秋風聲)  / fiwfiw'(吹)|	吹<al>吹|
-|            | falatfat (閃閃發亮) /*fatfat| 重疊<al>重疊~fat|
+We use the symbol "~" to mark reduplication. The annotation is based on the following four categories and five examples, in accordance with the glossing rules provided by our center:
 
-`是否需要標記到音串層次，取決於是否有剔除歷史中綴的詞項，若有可以按照例「秋風聲」處理，若無，則比照例「閃閃發亮」標記`
+我們使用「~」標記重疊，以下列四類五例為基礎，配合中心提供的 glossing rule 原則處理重疊相關的詞項：
 
-** Abbreviations list
+
+1. **Lexicalized Reduplication** | 詞彙化重疊:
+   - *wawa* (child/小孩) | `child(RED)/ 小孩(重疊)`
+
+2. **Plural Semantics Reduplication** | 複數語意重疊:
+   - *wawawawa* (children/小孩們) | `RED~child (RED)/ 重疊~小孩(重疊)`
+   - *lopalopasan* (peach orchard/桃子園) | `RED~peach-LOC / 重疊~桃子-處所語態`
+
+3. **Historical Infixation** | 歷史中綴:
+   - *faliwfiw'* (autumn wind sound/秋風聲) / *fiwfiw'* (blow) | `blow<al>blow / 吹<al>吹`
+   - *falatfat* (glittering/閃閃發亮) / *fatfat* (shine) | `RED<al>RED~fat / 重疊<al>重疊~fat`
+
+*Note: Whether to mark at the morpheme level depends on whether the historical infix has been removed. If it has, follow the example of "autumn wind sound." If not, follow the example of "glittering."*
+
+*是否需要標記到音串層次，取決於是否有剔除歷史中綴的詞項，若有可以按照例「秋風聲」處理，若無，則比照例「閃閃發亮」標記。*
+
+
+## Abbreviation list| 縮寫表
 
 | Abbreviation | English Translation | Chinese Translation |
 |--------------|---------------------|---------------------|
