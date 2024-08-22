@@ -19,7 +19,9 @@
 |MV	|	Middle Voice|	中間語態|
 |NCM|	Noun Class Marker|	名詞類別標記|
 |NF|	Nonfuture|	非未來|
+|PART| Particle| 助詞
 |PFV|	Perfective|	完成貌|
+|PREP| Preposition| 前置詞
 |PV	|Patient Voice|	受事語態|
 |RED|	Reduplication|	重疊|
 |STA|	Stative	|	靜態|
