@@ -18,8 +18,8 @@ We use the symbol "~" to mark reduplication. The annotation is based on the foll
    - *lopalopasan* (peach orchard/桃子園) | `RED~peach-LOC / 重疊~桃子-處所語態`
 
 3. **Historical Infixation** | 歷史中綴:
-   - *faliwfiw'* (autumn wind sound/秋風聲) / *fiwfiw'* (blow) | `blow<al>blow / 吹<al>吹`
-   - *falatfat* (glittering/閃閃發亮) / *fatfat* (shine) | `RED<al>RED~fat / 重疊<al>重疊~fat`
+   - *faliwfiw'* (autumn wind sound/秋風聲) / *fiwfiw* (blow) | `blow<al>blow / 吹<al>吹`
+   - *falatfat* (glittering/閃閃發亮) / **fatfat* (shine) | `RED<al>RED~fat / 重疊<al>重疊~fat`
 
 *Note: Whether to mark at the morpheme level depends on whether the historical infix has been removed. If it has, follow the example of "autumn wind sound." If not, follow the example of "glittering."*
 
