@@ -5,9 +5,9 @@
 
 ## Annotating Reduplication | 重疊標記說明
 
-We use the symbol "~" to mark reduplication. The annotation is based on the following four categories and five examples, in accordance with the glossing rules provided by our center:
+We use the symbol "~" to mark reduplication. The annotation is based on the following three categories and five examples, in accordance with the glossing rules provided by our center:
 
-我們使用「~」標記重疊，以下列四類五例為基礎，配合中心提供的 glossing rule 原則處理重疊相關的詞項：
+我們使用「~」標記重疊，以下列三類五例為基礎，配合中心提供的 glossing rule 原則處理重疊相關的詞項：
 
 
 1. **Lexicalized Reduplication** | 詞彙化重疊:
@@ -15,10 +15,10 @@ We use the symbol "~" to mark reduplication. The annotation is based on the foll
 
 2. **Plural Semantics Reduplication** | 複數語意重疊:
    - *wawawawa* (children/小孩們) | `RED~child (RED)/ 重疊~小孩(重疊)`
-   - *lopalopasan* (peach orchard/桃子園) | `RED~peach-LOC / 重疊~桃子-處所語態`
+   - *lopalopasan* (peach orchard/桃子園) | `RED~peach-LV / 重疊~桃子-處所語態`
 
 3. **Historical Infixation** | 歷史中綴:
-   - *faliwfiw'* (autumn wind sound/秋風聲) / *fiwfiw* (blow) | `blow<al>blow / 吹<al>吹`
+   - *faliwfiw* (autumn wind sound/秋風聲) / *fiwfiw* (blow) | `blow<al>blow / 吹<al>吹`
    - *falatfat* (glittering/閃閃發亮) / **fatfat* (shine) | `RED<al>RED~fat / 重疊<al>重疊~fat`
 
 *Note: Whether to mark at the morpheme level depends on whether the historical infix has been removed. If it has, follow the example of "autumn wind sound." If not, follow the example of "glittering."*
