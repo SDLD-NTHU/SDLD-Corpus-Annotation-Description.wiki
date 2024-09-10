@@ -84,6 +84,6 @@ Below contains a list of commonly used language codes from the ISO 639-3 standar
 |German	|德語	|deu||	
 |Vitenamese|	越南語|	vie	||
 |Japanese|	日語|	jpn	||
-
+|Korean|	韓語|	kor	||
 --------------
 Please ensure that the language code used is accurate and corresponds to the data being annotated. If you have any questions or need further assistance, feel free to contact us.
