@@ -62,7 +62,7 @@ Below contains a list of commonly used language codes from the ISO 639-3 standar
 |Seediq	|賽德克語|	trv|	De lu gu德鹿谷|
 |Chinese	|閩東語|	cdo	||
 |Chinese|	晉語|	cjy	||
-|Chinese|	國語|	cmn	||
+|Chinese|	華語|	cmn	||
 |Chinese|	桂北平话|	cnp	||
 |Chinese|	莆仙語|	cpx	||
 |Chinese|	桂南平话|	csp||	
