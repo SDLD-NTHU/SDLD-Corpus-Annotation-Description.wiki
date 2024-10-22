@@ -69,7 +69,7 @@ Below contains a list of commonly used language codes from the ISO 639-3 standar
 |Chinese|	惠州語	|czh	||
 |Chinese|	閩中語|	czo	||
 |Chinese|	贛語	|gan	||
-|Chinese	|客家話|	hak	||
+|Chinese	|客家語|	hak	||
 |Chinese	|湘語|	hsn	||
 |Chinese|	中古漢語|	ltc	||
 |Chinese|	古代漢語|	lzh||	
