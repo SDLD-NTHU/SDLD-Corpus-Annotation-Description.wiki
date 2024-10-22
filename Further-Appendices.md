@@ -53,3 +53,18 @@ We use the symbol "~" to mark reduplication. The annotation is based on the foll
 |RED|	Reduplication|	重疊|
 |STA|	Stative	|	靜態|
 |SUB|	Subordinator|	從屬連接詞|
+
+# Other Common Abbreviations 其他常用縮寫
+
+## Abbreviation list| 縮寫表
+
+| Abbreviation | English Translation | Chinese Translation |
+|--------------|---------------------|---------------------|
+|CAU	|Cause|	致事|
+|CONJ	|Conjunction|	連詞|
+|CONN	|Connective|	連結|
+|HON    |Honorific|	敬語|
+|MOOD	|Mood Particle|	語氣助詞|
+|SFP	|Sentence Final Particle|句末助詞|
+|TO	|GOAL|	終點|
+
