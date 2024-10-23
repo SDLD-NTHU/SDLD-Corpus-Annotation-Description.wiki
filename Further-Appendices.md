@@ -65,6 +65,7 @@ We use the symbol "~" to mark reduplication. The annotation is based on the foll
 |CONN	|Connective|	連結|
 |HON    |Honorific|	敬語|
 |MOOD	|Mood Particle|	語氣助詞|
+|PTCL| Particle| 助詞
 |SFP	|Sentence Final Particle|句末助詞|
 |TO	|GOAL|	終點|
 
