@@ -13,12 +13,12 @@
 
 
 ![範例：搭配字查詢](https://github.com/user-attachments/assets/e6936832-e1bc-422b-aabc-5d47e9799b60)
-範例：搭配字查詢
+搭配字查詢
 <br><br>
 
 
 ![範例：搭配詞查詢](https://github.com/user-attachments/assets/dd6e2da5-6a5a-4a95-9fab-ac58a37f85ee)
-範例：搭配詞查詢
+搭配詞查詢
 
 
 
@@ -32,11 +32,11 @@
 
 
 <img src="https://github.com/user-attachments/assets/c56244a5-ea37-4ace-9670-6a5e6d9e3404" alt="範例：選擇語言" width="800">
-範例：選擇語言
+選擇語言
 <br><br><br>
 
-<img src="https://github.com/user-attachments/assets/83202dc5-c27a-443b-8299-a675b41fde02" alt="範例：選擇語言" width="800">
-範例：選擇語言
+<img src="https://github.com/user-attachments/assets/83202dc5-c27a-443b-8299-a675b41fde02" alt="範例：選擇語料庫" width="800">
+選擇語料庫
 
 ---
 
@@ -47,13 +47,13 @@
 
 
 <img src="https://github.com/user-attachments/assets/dff6392e-6fe7-4160-ae20-38a5439f5726" alt="範例：範例：關鍵字索引" width="800">
-範例：關鍵字索引
+關鍵字索引
 <br><br><br>
 <img src="https://github.com/user-attachments/assets/439d0cd6-fad6-41f1-b2c5-27068fe13880" alt="範例：範例：顯示關鍵字的前後字串" width="800">
-範例：顯示關鍵字的前後字串 
+顯示關鍵字的前後字串 
 <br><br><br>
 <img src="https://github.com/user-attachments/assets/69bcb0f0-a28f-4cec-9783-f749cf22348b" alt="範例：範例：顯示關鍵字的前後字串" height="500">
-範例：下載結果
+下載結果
 
 ---
 
@@ -83,7 +83,7 @@
 
 
 <img src="https://github.com/user-attachments/assets/4d0018ca-43a9-4c1e-a7ee-224fbf15b9d0" alt="範例：範例：顯示關鍵字的前後字串" width="800">
-範例：進階搜索
+進階搜索
 
 
 ---
