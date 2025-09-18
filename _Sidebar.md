@@ -1,6 +1,6 @@
 **SDLD**
 * [Home](https://github.com/SDLD-NTHU/SDLD-Corpus-Annotation-Description/wiki)
-* [首頁](https://github.com/SDLD-NTHU/SDLD-Corpus-Annotation-Description/wiki/SDLD-%E8%AA%9E%E6%96%99%E5%BA%AB%E9%A6%96%E9%A0%81)
+* [首頁](https://github.com/SDLD-NTHU/SDLD-Corpus-Annotation-Description/wiki/%E9%A6%96%E9%A0%81)
 
 
 **Usage Guides**
