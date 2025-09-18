@@ -8,14 +8,14 @@ This Wiki provides detailed information about the annotation guidelines, abbrevi
 ## 🔗 Quick Navigation
 
 - **Usage Guides**
-  - [Corpus Usage Guide](語料庫使用說明)
+  - [Corpus Usage Guide](https://github.com/SDLD-NTHU/SDLD-Corpus-Annotation-Description/wiki/%E8%AA%9E%E6%96%99%E5%BA%AB%E4%BD%BF%E7%94%A8%E8%AA%AA%E6%98%8E-(Corpus-Usage-Guide))
 
 - **Annotation Guidelines / Abbreviations**
   - [Standard Abbreviations](Standard-Abbreviation) — Derived from the *Leipzig Glossing Rules*
   - [Further Appendices](Further-Appendices) — SDLD’s custom appendices and annotation guidelines, including Austronesian and other languages
 
 - **Language Codes**
-  - [ISO639-3 / Language Codes](ISO639-3)
+  - [ISO639-3 / Language Codes](https://github.com/SDLD-NTHU/SDLD-Corpus-Annotation-Description/wiki/Language-Codes)
 
 ---
 
@@ -39,7 +39,7 @@ You are welcome to submit Issues or Pull Requests (PRs) to help improve this doc
 ## 🌐 Language Switch
 
 - English: **Current page**  
-- 中文: [首頁](./Home-zh)
+- 中文: [首頁](https://github.com/SDLD-NTHU/SDLD-Corpus-Annotation-Description/wiki/SDLD-%E8%AA%9E%E6%96%99%E5%BA%AB%E9%A6%96%E9%A0%81)
 
 ---
 
