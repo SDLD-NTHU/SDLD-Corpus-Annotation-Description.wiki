@@ -11,13 +11,12 @@
 - **搭配字查詢**：顯示包含該字的詞目（例：「花」→「花欉」）  
 - **搭配詞查詢**：僅顯示與詞目完全相符的語料（例：「花」→「花」）  
 
-
-![範例：搭配字查詢](https://github.com/user-attachments/assets/e6936832-e1bc-422b-aabc-5d47e9799b60)
+<img src="https://github.com/user-attachments/assets/e6936832-e1bc-422b-aabc-5d47e9799b60" alt="範例：搭配字查詢" width="800">
 搭配字查詢
+
 <br><br>
 
-
-![範例：搭配詞查詢](https://github.com/user-attachments/assets/dd6e2da5-6a5a-4a95-9fab-ac58a37f85ee)
+<img src="https://github.com/user-attachments/assets/dd6e2da5-6a5a-4a95-9fab-ac58a37f85ee" alt="範例：範例：搭配詞查詢" width="800">
 搭配詞查詢
 
 
