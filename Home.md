@@ -1,16 +1,50 @@
-# SDLD Corpus
+# SDLD Corpus Annotation Project (English Home)
 
-Welcome to the SDLD Corpus Annotation project. This Wiki provides detailed information about the abbreviation lists and language codes used in our corpus annotation.
+Welcome to the SDLD Corpus Annotation project.  
+This Wiki provides detailed information about the annotation guidelines, abbreviation lists, language codes, and usage guides for the SDLD corpora.
 
-## Lists of Abbreviations
+---
 
-Our corpus annotation primarily follows the Leipzig Glossing Rules, with corresponding Chinese abbreviations provided for reference by Chinese users. You can explore the following pages to find both Standard Abbreviations and Further Appendices:
+## 🔗 Quick Navigation
 
-- **[Standard Abbreviations](Standard-Abbreviation)**: Derived from the Leipzig Glossing Rules.
-- **[Further Appendices](Further-Appendices)**: Contains custom abbreviations and annotation guidelines for languages such as Austronesian languages and others, created by SDLD.
+- **Usage Guides**
+  - [Corpus Usage Guide](語料庫使用說明)
 
-## Language Codes
+- **Annotation Guidelines / Abbreviations**
+  - [Standard Abbreviations](Standard-Abbreviation) — Derived from the *Leipzig Glossing Rules*
+  - [Further Appendices](Further-Appendices) — SDLD’s custom appendices and annotation guidelines, including Austronesian and other languages
 
-All corpora are accompanied by ISO 639-3 language codes. The following page provides commonly used language codes and dialect classifications for Taiwan's indigenous languages and the languages of new immigrants in Taiwan:
+- **Language Codes**
+  - [ISO639-3 / Language Codes](ISO639-3)
 
-- **[Language Codes](Language-Codes)**
+---
+
+## 📚 What You Can Find Here
+
+- Unified **abbreviation lists** and **language codes** for consistent annotation across subprojects  
+- **Corpus usage tutorials**: word/keyword search, collocation search, monolingual & multilingual search, keyword indexing, Regex advanced search, export functions  
+- Continuous updates planned: FAQs, tutorials, demo corpora, and instructional videos  
+
+---
+
+## 🤝 Contributions and Edits
+
+You are welcome to submit Issues or Pull Requests (PRs) to help improve this documentation:  
+- Fix wording, add clarifications, or provide additional examples  
+- Add FAQs, figures, screenshots, or tutorial videos  
+- Contribute language codes or annotation cases  
+
+---
+
+## 🌐 Language Switch
+
+- English: **Current page**  
+- 中文: [首頁](./Home-zh)
+
+---
+
+## 🪪 Credits
+
+We acknowledge the support of our collaborating institutions and research partners.  
+When citing or reusing content from this Wiki, please provide proper attribution.# SDLD Corpus
+
