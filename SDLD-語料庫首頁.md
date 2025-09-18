@@ -7,14 +7,14 @@
 ## 🔗 快速導覽
 
 - **使用指南**
-  - [語料庫使用說明](./語料庫使用說明)
+  - [語料庫使用說明](https://github.com/SDLD-NTHU/SDLD-Corpus-Annotation-Description/wiki/%E8%AA%9E%E6%96%99%E5%BA%AB%E4%BD%BF%E7%94%A8%E8%AA%AA%E6%98%8E-(Corpus-Usage-Guide))
 
 - **標註規範 / 縮寫**
-  - [Standard Abbreviations](./Standard-Abbreviations) — 主要依據 *Leipzig Glossing Rules*
-  - [Further Appendices](./Further-Appendices) — SDLD 自訂補充與跨語言標註指引
+  - [Standard Abbreviations](https://github.com/SDLD-NTHU/SDLD-Corpus-Annotation-Description/wiki/Standard-Abbreviation) — 主要依據 *Leipzig Glossing Rules*
+  - [Further Appendices](https://github.com/SDLD-NTHU/SDLD-Corpus-Annotation-Description/wiki/Further-Appendices) — SDLD 自訂補充與跨語言標註指引
 
 - **語言代碼**
-  - [ISO639-3 / Language Codes](./ISO639-3)
+  - [ISO639-3 / Language Codes](https://github.com/SDLD-NTHU/SDLD-Corpus-Annotation-Description/wiki/Language-Codes)
 
 ---
 
